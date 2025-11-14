@@ -1,0 +1,47 @@
+{
+  "profile_id": "user123",
+  "modality_scores": {
+    "text": 0.18222222222222223
+  },
+  "modality_results": {
+    "text": {
+      "fake_probability": 0.18222222222222223,
+      "features": {
+        "text_length": 266,
+        "word_count": 45,
+        "avg_word_length": 4.933333333333334,
+        "sentence_count": 1,
+        "unique_words_ratio": 0.8888888888888888,
+        "sentiment_polarity": 0.5064034598214285,
+        "sentiment_subjectivity": 0.6285714285714286,
+        "flesch_reading_ease": 23.920000000000044,
+        "flesch_kincaid_grade": 21.102222222222228,
+        "gunning_fog_index": 22.444444444444446,
+        "excessive_caps": 0.06666666666666667,
+        "excessive_punctuation": 0.08888888888888889,
+        "repeated_words": 0.0,
+        "generic_phrases": 0.06666666666666667,
+        "spam_indicators": 0.022222222222222223,
+        "personal_info_density": 0.0,
+        "emotional_language_density": 0.06666666666666667,
+        "hashtag_density": 0.0,
+        "mention_density": 0.0
+      },
+      "risk_factors": [
+        "Excessive punctuation",
+        "Generic/suspicious phrases detected",
+        "Spam indicators present"
+      ],
+      "confidence": 0.33097950768849205
+    }
+  },
+  "risk_factors": [
+    "Spam indicators present",
+    "Excessive punctuation",
+    "Generic/suspicious phrases detected"
+  ],
+  "detection_timestamp": "2025-07-02T19:12:57",
+  "overall_score": 0.18222222222222223,
+  "classification": "REAL",
+  "confidence": 0.33097950768849205
+}

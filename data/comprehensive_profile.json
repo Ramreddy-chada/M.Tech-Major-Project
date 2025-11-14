@@ -1,0 +1,46 @@
+{
+  "id": "comprehensive_user",
+  "username": "money_maker_2024",
+  "bio": "I love making money fast! Click here for amazing opportunities! URGENT!!! LIMITED TIME OFFER!!! DON'T MISS OUT!!!",
+  "posts": [
+    "Make money from home! No experience needed!",
+    "URGENT: Limited time offer! Don't miss out!",
+    "Earn $5000 per week working from home!!!",
+    "GUARANTEED MONEY!!! RISK-FREE INVESTMENT!!!",
+    "AMAZING DEAL!!! DON'T MISS OUT!!!",
+    "ONCE IN A LIFETIME OPPORTUNITY!!!",
+    "EXCLUSIVE OFFER!!! ACT NOW!!!",
+    "INCREDIBLE PROFITS!!! NO RISK!!!"
+  ],
+  "comments": [
+    "This is AMAZING!!!",
+    "I want to make money too!!!",
+    "Sign me up NOW!!!",
+    "INCREDIBLE OPPORTUNITY!!!",
+    "I NEED THIS!!!",
+    "HOW DO I START???",
+    "THIS IS FANTASTIC!!!",
+    "WOW!!! THIS IS INCREDIBLE!!!",
+    "I CAN'T BELIEVE THIS!!!",
+    "SIGN ME UP IMMEDIATELY!!!"
+  ],
+  "profile_picture": "data/sample_image.jpg",
+  "activity_data": {
+    "posts_per_day": 15,
+    "comments_per_day": 50,
+    "likes_per_day": 200,
+    "shares_per_day": 10,
+    "account_age_days": 3,
+    "last_active_days": 0,
+    "followers_count": 5000,
+    "following_count": 50,
+    "friends_count": 10,
+    "profile_completeness": 0.3,
+    "verified_status": false,
+    "rapid_following": true,
+    "suspicious_activity": true,
+    "activity_history": [20, 15, 25, 30, 10, 35, 40, 45, 50, 55],
+    "avg_response_time_hours": 0.5,
+    "response_consistency": 0.2
+  }
+} 

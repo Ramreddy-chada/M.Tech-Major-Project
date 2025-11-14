@@ -1,0 +1,21 @@
+{
+  "id": "user123",
+  "username": "john_doe",
+  "bio": "I love making money fast! Click here for amazing opportunities!",
+  "posts": [
+    "Make money from home! No experience needed!",
+    "URGENT: Limited time offer! Don't miss out!",
+    "Earn $5000 per week working from home!!!"
+  ],
+  "comments": [
+    "This is AMAZING!!!",
+    "I want to make money too!!!",
+    "Sign me up NOW!!!"
+  ],
+  "profile_picture": "path/to/image.jpg",
+  "activity_data": {
+    "posts_per_day": 5,
+    "comments_per_day": 20,
+    "account_age_days": 7
+  }
+} 
